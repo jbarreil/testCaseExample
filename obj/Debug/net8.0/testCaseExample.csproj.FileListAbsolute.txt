@@ -1,0 +1,6 @@
+/workspaces/testCaseExample/obj/Debug/net8.0/testCaseExample.csproj.AssemblyReference.cache
+/workspaces/testCaseExample/obj/Debug/net8.0/testCaseExample.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/testCaseExample/obj/Debug/net8.0/testCaseExample.AssemblyInfoInputs.cache
+/workspaces/testCaseExample/obj/Debug/net8.0/testCaseExample.AssemblyInfo.cs
+/workspaces/testCaseExample/obj/Debug/net8.0/testCaseExample.csproj.CoreCompileInputs.cache
+/workspaces/testCaseExample/obj/Debug/net8.0/testCaseExample.sourcelink.json
